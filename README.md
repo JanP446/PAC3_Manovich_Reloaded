@@ -19,7 +19,7 @@ Aquesta transformació ha propiciat que diferents mitjans puguin coexistir dins 
 
 Podem definir la multimèdia com la combinació de diferents mitjans dins d’un mateix entorn, en què cadascun conserva les seves característiques, el seu llenguatge i la seva manera d’organitzar i representar la informació.
 
-Para distinguir entre la multimedia y los medios híbridos hay que fijarse en si la estructura original de los datos se ve afectada o no cuando se combinan varios medios (Manovich)
+> Para distinguir entre la multimedia y los medios híbridos hay que fijarse en si la estructura original de los datos se ve afectada o no cuando se combinan varios medios (Manovich)
 
 I com podríem saber si ens trobem davant d’una hibridació de mitjans o d’un cas de multimèdia?
 
