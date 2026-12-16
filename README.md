@@ -8,7 +8,7 @@
 
 ---
 
-<img width="1920" height="500" alt="lushfoil-photography-sim-4" src="https://github.com/user-attachments/assets/7dfff3dc-6414-4069-b11c-455a060a154e" />
+<img width="1920" height="200" alt="lushfoil-photography-sim-4" src="https://github.com/user-attachments/assets/7dfff3dc-6414-4069-b11c-455a060a154e" />
 
 ## Introducció
 
