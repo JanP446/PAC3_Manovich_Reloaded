@@ -66,6 +66,8 @@ Continua sent cinema si l’espectador decideix l’ordre de visualització? No 
 
 ## Lushfoil Photography Sim (2024)
 
+
+
 ## Conclusions
 
 ## Referències i bibliografia
@@ -73,6 +75,10 @@ Continua sent cinema si l’espectador decideix l’ordre de visualització? No 
 ## Ús de la intel·ligència artificial
 
 ## Llicència
+
+Aquest treball es publica sota la llicència
+
+
 
 Aquest treball es publica sota la llicència
 [Creative Commons CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ca).
