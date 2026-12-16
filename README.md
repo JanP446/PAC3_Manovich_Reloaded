@@ -44,7 +44,7 @@ El *match cut* és una tècnica de muntatge cinematogràfic que permet connectar
 
 Per exemple, si selecciones una copa de vi en una escena, pots accedir a una altra gravació en què aparegui una copa semblant, encara que pertanyi a una pel·lícula diferent.
 
-<img width="500" height="300" alt="ieST0q6LmsKfTPOJJG0fuQXXWZCHTEe0pxksQN7UzLxNtf5iOScc89BedZYUueZiBmODncl2zwKrXyUGR9s3INgWQ15khwoTH98Te5ub3s-J3VVjzMf3nCDLHj4oBDYxxYpD83xcNpWauKItIwtJPD5BZZh9OwJD9mf68FsYqJ08zk8ZZndGJue5Tg5eSGhY" src="https://github.com/user-attachments/assets/e609c10d-2dcb-4759-b677-3d76a8fb25a9" />
+<img width="600" height="400" alt="ieST0q6LmsKfTPOJJG0fuQXXWZCHTEe0pxksQN7UzLxNtf5iOScc89BedZYUueZiBmODncl2zwKrXyUGR9s3INgWQ15khwoTH98Te5ub3s-J3VVjzMf3nCDLHj4oBDYxxYpD83xcNpWauKItIwtJPD5BZZh9OwJD9mf68FsYqJ08zk8ZZndGJue5Tg5eSGhY" src="https://github.com/user-attachments/assets/e609c10d-2dcb-4759-b677-3d76a8fb25a9" />
 
 
 A diferència d’una pel·lícula convencional, no existeix un ordre únic de visualització. Cada jugador pot descobrir les gravacions en un ordre diferent, establir les seves pròpies connexions i elaborar hipòtesis sobre què ha passat.
