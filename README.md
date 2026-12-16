@@ -1,5 +1,5 @@
-# PAC 3: Manovich Reloaded
-## Redescobrint la hibridació
+# PAC 3: Cultura digital
+## El cinema i la fotografia sota les ulleres de Manovich
 
 **Autor:** Jan Pérez Cuenca  
 **Assignatura:** Cultura Digital  
@@ -9,6 +9,7 @@
 ---
 
 ## Introducció
+
 Al llibre *El software toma el mando*, Lev Manovich analitza com el programari ha transformat els mitjans tradicionals.
 
 Per a algú que només ha conegut la tecnologia actual, aquestes definicions poden resultar ambigües, ja que avui dia convivim constantment amb exemples d’hibridació. Utilitzem aquests nous mitjans i hi interactuem sense ser plenament conscients dels processos que els han originat. Per poder entendre el pensament de Manovich, primer cal comprendre què són els nous mitjans.
@@ -28,6 +29,33 @@ Segons Manovich (2013), una de les maneres de distingir aquests dos fenòmens é
 A continuació, analitzarem dos casos d’hibridació dins del món dels videojocs: *IMMORTALITY* i *Lushfoil Photography Sim*. Dos exemples que permeten observar, des de perspectives diferents, com el programari transforma les tècniques i els llenguatges de mitjans tradicionals com el cinema i la fotografia.
 
 ## IMMORTALITY (2022)
+
+*IMMORTALITY* (2022) és un videojoc narratiu i experimental desenvolupat per Half Mermaid i dirigit per Sam Barlow, en què el jugador ha d’investigar la misteriosa desaparició de Marissa Marcel, una actriu fictícia que va protagonitzar tres pel·lícules que mai no es van estrenar.
+
+En els seus inicis, el cinema estava principalment reservat a les sales de projecció. En temps més moderns, a través de les plataformes de *streaming*, el cinema s’ha desplaçat cap a la comoditat de la llar i, en els últims anys, també l’hem pogut veure integrat en mitjans interactius, com els videojocs.
+
+Fa dècades, hauria estat difícil imaginar que el cinema es pogués fusionar amb els videojocs, però és així. Un dels exemples més recents i destacables és *IMMORTALITY*, en què no només es pretén explicar una història a través del metratge, sinó que l’espectador ha d’interactuar amb la història per poder resoldre el misteri que es planteja en les diferents escenes. L’espectador deixa de ser un subjecte passiu per convertir-se en un subjecte actiu, una proposta realment innovadora dins del cinema.
+
+*IMMORTALITY* permet gaudir del bon cinema, però renova la fórmula tradicional, fent que l’usuari pugui participar en el descobriment de la història i no sigui un simple espectador. El jugador disposa d’una interfície que recorda un programa de muntatge audiovisual. Pot reproduir, pausar, rebobinar i avançar les gravacions, així com examinar-ne els fotogrames.
+
+L’objectiu és descobrir nous fragments audiovisuals, establir connexions entre ells i reconstruir la història de l’actriu.
+
+El *match cut* és una tècnica de muntatge cinematogràfic que permet connectar dos plans mitjançant una semblança visual, conceptual o de moviment. En aquest videojoc, aquesta tècnica es converteix en una mecànica d’interacció.
+
+Per exemple, si selecciones una copa de vi en una escena, pots accedir a una altra gravació en què aparegui una copa semblant, encara que pertanyi a una pel·lícula diferent.
+
+A diferència d’una pel·lícula convencional, no existeix un ordre únic de visualització. Cada jugador pot descobrir les gravacions en un ordre diferent, establir les seves pròpies connexions i elaborar hipòtesis sobre què ha passat.
+
+*IMMORTALITY* és un cas d’hibridació, ja que, a diferència d’un videojoc convencional, en què hi pot haver escenes cinematogràfiques durant les quals el jugador deixa de ser un subjecte actiu, a *IMMORTALITY* el cinema és el mateix videojoc. No hi ha una separació entre les escenes cinematogràfiques i les interaccions del jugador.
+
+El programari dota les gravacions d’una propietat que no tenien: la interactivitat.
+
+Manovich defensa que la hibridació no consisteix únicament a combinar continguts, sinó també tècniques i formes d’expressió de diferents mitjans. El *match cut* n’és un exemple clar. En el cinema tradicional, aquesta tècnica no busca la interactivitat, sinó que contribueix a explicar una història. En canvi, en aquest nou mitjà, hi ha una connexió entre les imatges i els elements seleccionables, fet que permet al jugador intervenir en el descobriment de la història. El programari transforma una tècnica de muntatge cinematogràfic en una mecànica de videojoc.
+
+En les pel·lícules tradicionals, els plans segueixen una seqüència preestablerta. A *IMMORTALITY*, les gravacions formen un espai que el jugador pot explorar de manera no lineal. Segons el que selecciona el jugador, el programari decideix mostrar una gravació o una altra.
+
+Continua sent cinema si l’espectador decideix l’ordre de visualització? No del tot: ens trobem davant d’una hibridació entre el cinema i els videojocs.
+
 
 ## Lushfoil Photography Sim (2024)
 
