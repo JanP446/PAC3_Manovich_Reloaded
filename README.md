@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Introducció
+## Introducció
 Al llibre *El software toma el mando*, Lev Manovich analitza com el programari ha transformat els mitjans tradicionals.
 
 Per a algú que només ha conegut la tecnologia actual, aquestes definicions poden resultar ambigües, ja que avui dia convivim constantment amb exemples d’hibridació. Utilitzem aquests nous mitjans i hi interactuem sense ser plenament conscients dels processos que els han originat. Per poder entendre el pensament de Manovich, primer cal comprendre què són els nous mitjans.
@@ -27,17 +27,17 @@ Segons Manovich (2013), una de les maneres de distingir aquests dos fenòmens é
 
 A continuació, analitzarem dos casos d’hibridació dins del món dels videojocs: *IMMORTALITY* i *Lushfoil Photography Sim*. Dos exemples que permeten observar, des de perspectives diferents, com el programari transforma les tècniques i els llenguatges de mitjans tradicionals com el cinema i la fotografia.
 
-## 2. Cas 1: IMMORTALITY (2022)
+## IMMORTALITY (2022)
 
-## 3. Cas 2: Lushfoil Photography Sim (2024)
+## Lushfoil Photography Sim (2024)
 
-## 4. Conclusions
+## Conclusions
 
-## 5. Referències i bibliografia
+## Referències i bibliografia
 
-## 6. Ús de la intel·ligència artificial
+## Ús de la intel·ligència artificial
 
-## 7. Llicència
+## Llicència
 
 Aquest treball es publica sota la llicència
 [Creative Commons CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ca).
