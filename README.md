@@ -98,7 +98,8 @@ Continua sent fotografia si allò que fotografiem no existeix físicament? No be
 
 ## Ús de la intel·ligència artificial
 
-## Llicència
 
+
+---
 Aquest treball es publica sota la llicència
 [Creative Commons CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ca).
