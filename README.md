@@ -94,11 +94,32 @@ Continua sent fotografia si allò que fotografiem no existeix físicament? No be
 
 ## Conclusions
 
+Estem davant de dos mitjans híbrids independents. Tots dos s’engloben dins del tractament de la imatge digital, encara que ens trobem davant de dos tipus diferents de dades: el cinema interactiu i la fotografia en un espai tridimensional digital.
+
+En aquest procés d’evolució cap al mitjà híbrid, tots dos es desenvolupen a través d’una sèrie de característiques, eines i metodologies comunes. No obstant això, el resultat final, com pot apreciar l’usuari, és completament diferent, tant pel que fa a l’ús com a l’estètica i al tipus de dades resultant del procés d’hibridació.
+
+Aquests nous mitjans híbrids no sorgeixen del no-res, sinó que es dissenyen a partir de la combinació i la transformació de les propietats i les tècniques dels mitjans preexistents. És el que Manovich defineix com a hibridació.
+
+En l’actualitat, en una era en què predomina allò digital, estem envoltats de mitjans híbrids sense ser-ne plenament conscients.
+
 ## Referències i bibliografia
+
+- Annapurna Interactive. (s. d.-b). *Lushfoil Photography Sim*. https://annapurnainteractive.com/es-es/games/lushfoil-photography-sim
+
+- Half Mermaid. (s. d.). *IMMORTALITY*. Steam. https://store.steampowered.com/app/1350200/IMMORTALITY/
+
+- Manovich, L. (2013). *El software toma el mando* (Y. Garcia Porres, trad.). Editorial UOC. https://es.scribd.com/document/653599816/El-Software-Toma-El-Mando
+
+- Van Allen, E. (2022, 13 de juny). *Sam Barlow and Half Mermaid talk film, form, and stardom in Immortality*. Destructoid. https://www.destructoid.com/immortality-preview-interview-half-mermaid-fmv/
 
 ## Ús de la intel·ligència artificial
 
+Durant l’elaboració d’aquesta PAC s’ha utilitzat l’eina ChatGPT (OpenAI, 2026) com a suport per a la tría dels dos productes híbrids,
+a la correcció ortogràfica i gramatical, l’organització i la resolució de dubtes relacionats amb la 
+terminologia de Manovich. 
 
+OpenAI. (2026). ChatGPT [Model de llenguatge d’intel·ligència artificial]. 
+https://chatgpt.com/ 
 
 ---
 Aquest treball es publica sota la llicència
