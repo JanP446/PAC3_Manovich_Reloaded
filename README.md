@@ -64,7 +64,7 @@ En les pel·lícules tradicionals, els plans segueixen una seqüència preestabl
 Continua sent cinema si l’espectador decideix l’ordre de visualització? No del tot: ens trobem davant d’una hibridació entre el cinema i els videojocs.
 
 
-## Lushfoil Photography Sim (2024)
+## Lushfoil Photography Sim (2025)
 
 A diferència d’*IMMORTALITY*, que transforma el cinema en una experiència interactiva, *Lushfoil Photography Sim* ho fa amb la fotografia.
 
@@ -114,7 +114,7 @@ En l’actualitat, en una era en què predomina allò digital, estem envoltats d
 
 ## Ús de la intel·ligència artificial
 
-Durant l’elaboració d’aquesta PAC s’ha utilitzat l’eina ChatGPT (OpenAI, 2026) com a suport per a la tría dels dos productes híbrids,
+Durant l’elaboració d’aquesta PAC s’ha utilitzat l’eina ChatGPT (OpenAI, 2026) com a suport per a la tria dels dos productes híbrids,
 a la correcció ortogràfica i gramatical, l’organització i la resolució de dubtes relacionats amb la 
 terminologia de Manovich. 
 
