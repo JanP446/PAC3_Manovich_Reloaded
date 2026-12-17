@@ -82,7 +82,7 @@ El jugador es pot desplaçar lliurement pels diferents entorns, buscant perspect
 
 La càmera virtual permet ajustar paràmetres com la sensibilitat ISO, la profunditat de camp, la temperatura del color o la lluminositat. És a dir, una simulació d’una càmera real dins del programari.
 
-<img width="800" height="500" alt="lushfoil-photography-sim-800x500-2" src="https://github.com/user-attachments/assets/f655f8c3-de48-4cfc-af9a-5f1053542965" />
+<img width="600" height="300" alt="lushfoil-photography-sim-800x500-2" src="https://github.com/user-attachments/assets/f655f8c3-de48-4cfc-af9a-5f1053542965" />
 
 La diferència és que el videojoc permet controlar elements com la direcció de la llum, la boira, la pluja o el vent, fet que permet al jugador adaptar les condicions ambientals per aconseguir fotografies virtuals estèticament atractives.
 
