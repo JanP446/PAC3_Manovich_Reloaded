@@ -66,7 +66,31 @@ Continua sent cinema si l’espectador decideix l’ordre de visualització? No 
 
 ## Lushfoil Photography Sim (2024)
 
+A diferència d’*IMMORTALITY*, que transforma el cinema en una experiència interactiva, *Lushfoil Photography Sim* ho fa amb la fotografia.
 
+És un videojoc de simulació fotogràfica desenvolupat per Matt Newell i publicat per Annapurna Interactive. El jugador explora paisatges naturals virtuals inspirats en localitzacions reals, amb l’objectiu de fotografiar paisatges naturals utilitzant una càmera que reprodueix el funcionament d’una de real.
+
+
+<img width="1391" height="787" alt="Captura de pantalla 2026-12-17 102455" src="https://github.com/user-attachments/assets/d4f1313b-1dc1-4fad-831e-03fbd49ef6df" />
+
+
+L’aparició de la fotografia va suposar una evolució dels mitjans de representació visual, però no necessàriament una hibridació de la pintura, ja que, malgrat compartir convencions estètiques, totes dues utilitzen tècniques de creació diferents.
+
+La fotografia ha estat tan important que avui dia també la podem trobar integrada en els videojocs. Actualment, podem trobar experiències interactives basades en activitats quotidianes de la vida real: pescar, ordenar una llar, vestir-se, maquillar-se i, és clar, practicar la fotografia.
+
+El jugador es pot desplaçar lliurement pels diferents entorns, buscant perspectives interessants, observant el paisatge i escollint els millors angles. No es tracta només de «fer una captura de pantalla», sinó d’aplicar tècniques reals de fotografia dins d’un mitjà virtual, amb una càmera que replica el funcionament d’una de real.
+
+La càmera virtual permet ajustar paràmetres com la sensibilitat ISO, la profunditat de camp, la temperatura del color o la lluminositat. És a dir, una simulació d’una càmera real dins del programari.
+
+<img width="800" height="500" alt="lushfoil-photography-sim-800x500-2" src="https://github.com/user-attachments/assets/f655f8c3-de48-4cfc-af9a-5f1053542965" />
+
+La diferència és que el videojoc permet controlar elements com la direcció de la llum, la boira, la pluja o el vent, fet que permet al jugador adaptar les condicions ambientals per aconseguir fotografies virtuals estèticament atractives.
+
+En un videojoc convencional, la fotografia sol ser una funcionalitat secundària, però a *Lushfoil* és el nucli de l’experiència. Simula diferents elements de la vida real: una càmera fotogràfica, un entorn tridimensional, la il·luminació i les condicions climàtiques. És a dir, es tracta d’un entorn virtual que simula allò que et podries trobar si anessis a la muntanya a practicar fotografia.
+
+En resum, aquesta simulació reprodueix el funcionament d’un mitjà tradicional, la fotografia, amb una combinació interessant d’elements de la realitat i noves propietats que un fotògraf convencional no tindria, com ara modificar instantàniament les condicions climàtiques. Aquest fenomen encaixa amb el concepte d’hibridació de Manovich (2013), ja que les tècniques pròpies de la fotografia es fusionen amb les possibilitats interactives i de simulació del programari.
+
+Continua sent fotografia si allò que fotografiem no existeix físicament? No ben bé, almenys si ens referim a la fotografia en el seu sentit tradicional. Ens trobem davant d’un tipus de «fotografia virtual», una hibridació entre la fotografia tradicional i els videojocs.
 
 ## Conclusions
 
@@ -75,10 +99,6 @@ Continua sent cinema si l’espectador decideix l’ordre de visualització? No 
 ## Ús de la intel·ligència artificial
 
 ## Llicència
-
-Aquest treball es publica sota la llicència
-
-
 
 Aquest treball es publica sota la llicència
 [Creative Commons CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ca).
