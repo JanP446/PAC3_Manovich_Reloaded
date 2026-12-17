@@ -71,7 +71,7 @@ A diferència d’*IMMORTALITY*, que transforma el cinema en una experiència in
 És un videojoc de simulació fotogràfica desenvolupat per Matt Newell i publicat per Annapurna Interactive. El jugador explora paisatges naturals virtuals inspirats en localitzacions reals, amb l’objectiu de fotografiar paisatges naturals utilitzant una càmera que reprodueix el funcionament d’una de real.
 
 
-<img width="1391" height="787" alt="Captura de pantalla 2026-12-17 102455" src="https://github.com/user-attachments/assets/d4f1313b-1dc1-4fad-831e-03fbd49ef6df" />
+<img width="600" height="300" alt="Captura de pantalla 2026-12-17 102455" src="https://github.com/user-attachments/assets/d4f1313b-1dc1-4fad-831e-03fbd49ef6df" />
 
 
 L’aparició de la fotografia va suposar una evolució dels mitjans de representació visual, però no necessàriament una hibridació de la pintura, ja que, malgrat compartir convencions estètiques, totes dues utilitzen tècniques de creació diferents.
